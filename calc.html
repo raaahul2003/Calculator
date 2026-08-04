@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./calc.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+</head>
+<body>
+    <div class="d-flex align-items-center justify-content-center min-vh-100 flex-column">
+        <div>
+            <input id="output" type="text"  placeholder="0">
+        </div>
+        <div class="d-flex gap-2 mt-2">
+        <button id="ac" onclick="clearAll()">AC</button>
+        <button id="remove" onclick="removeOne(output)"><i class="fa-solid fa-delete-left" style="color: rgb(0, 0, 0);"></i></button>
+        <button id="moduls" onclick="displayData('%')">%</button>
+        <button id="divide" onclick="displayData('/')">/</button>
+        </div>
+
+        <div class="d-flex gap-2 mt-2">
+        <button id="seven" onclick="displayData('7')">7</button>
+        <button id="eight" onclick="displayData('8')">8</button>
+        <button id="nine" onclick="displayData('9')">9</button>
+        <button id="multiply" onclick="displayData('*')">*</button>
+        </div>
+
+        <div class="d-flex gap-2 mt-2">
+        <button id="six" onclick="displayData('6')">6</button>
+        <button id="five" onclick="displayData('5')">5</button>
+        <button id="four" onclick="displayData('4')">4</button>
+        <button id="minus" onclick="displayData('-')">-</button>
+        </div>
+
+        <div class="d-flex gap-2 mt-2">
+        <button id="three" onclick="displayData('3')">3</button>
+        <button id="two" onclick="displayData('2')">2</button>
+        <button id="one" onclick="displayData('1')">1</button>
+        <button id="plus" onclick="displayData('+')">+</button>
+        </div>
+
+        <div class="d-flex gap-2 mt-2">
+        <button id="zero" onclick="displayData('0')">0</button>
+        <button id="dot" onclick="displayData('.')">.</button>
+        <button id="equal" onclick="displayResult()">=</button>
+        </div>
+    </div>
+</body>
+<script src="./script.js">
+    
+</script>
+</html>
